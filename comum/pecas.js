@@ -108,7 +108,7 @@
         <path d="${CORPO.camiseta}" fill="${hex}" stroke="${t.borda}" stroke-width="1.5" stroke-linejoin="round"/>
         ${estampar('camiseta', estampa, t, hex)}
         ${sombras('camiseta')}
-        <path d="M148,58 C170,67 230,67 252,58 C234,84 166,84 148,58 Z" fill="${t.dentro}"/>
+        <path d="M148,58 C170,67 230,67 252,58 C234,84 166,84 148,58 Z" fill="${hex}"/><path d="M148,58 C170,67 230,67 252,58 C234,84 166,84 148,58 Z" fill="${t.dentro}"/>
         <path d="M148,58 C166,84 234,84 252,58 L262,62 C240,97 160,97 138,62 Z" fill="${hex}"/>
         <path d="M148,58 C166,84 234,84 252,58 L262,62 C240,97 160,97 138,62 Z" fill="${t.faixa}" stroke="${t.linha}" stroke-width="1"/>
         ${par(`<path d="M322,84 C312,120 306,150 300,172" fill="none" stroke="${t.linha}" stroke-width="1.2"/>
@@ -126,7 +126,7 @@
           <path d="M378,170 L326,204 L320,195 L372,161 Z" fill="${hex}"/>
           <path d="M378,170 L326,204 L320,195 L372,161 Z" fill="${t.canelado}"/>`)}
         <path d="M98,398 Q200,412 302,398" fill="none" stroke="${t.linha}" stroke-width="1" stroke-dasharray="3 2.5"/>
-        <path d="M150,56 C172,64 228,64 250,56 L202,86 L198,86 Z" fill="${t.dentro}"/>
+        <path d="M150,56 C172,64 228,64 250,56 L202,86 L198,86 Z" fill="${hex}"/><path d="M150,56 C172,64 228,64 250,56 L202,86 L198,86 Z" fill="${t.dentro}"/>
         <rect x="190" y="82" width="20" height="70" fill="${hex}"/>
         <rect x="190" y="82" width="20" height="70" fill="${t.faixa}" stroke="${t.linha}" stroke-width="1"/>
         <circle cx="200" cy="106" r="3.6" fill="${t.botao}" stroke="rgba(0,0,0,.35)" stroke-width=".8"/>
@@ -151,7 +151,7 @@
         </g>
         ${botoes}
         <path d="M229,152 h44 v38 l-22,11 l-22,-11 Z" fill="${t.faixa}" stroke="${t.linha}" stroke-width="1.1" stroke-linejoin="round"/>
-        <path d="M150,54 C174,62 226,62 250,54 L202,82 L198,82 Z" fill="${t.dentro}"/>
+        <path d="M150,54 C174,62 226,62 250,54 L202,82 L198,82 Z" fill="${hex}"/><path d="M150,54 C174,62 226,62 250,54 L202,82 L198,82 Z" fill="${t.dentro}"/>
         ${par(`<path d="M252,50 L201,80 L229,118 L273,62 Z" fill="${hex}" stroke="${t.borda}" stroke-width="1.3" stroke-linejoin="round"/>
           <path d="M252,50 L201,80 L229,118 L273,62 Z" fill="${t.faixa}"/>`)}`;
     },
@@ -190,7 +190,7 @@
         <path d="M200,80 V406" fill="none" stroke="${t.dentro}" stroke-width="2.4"/>
         <path d="M200,80 V406" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2.4" stroke-dasharray="1 3.4"/>
         <rect x="196.5" y="92" width="7" height="14" rx="2" fill="#C9CACD" stroke="rgba(0,0,0,.35)" stroke-width=".8"/>
-        <path d="M150,58 C172,50 228,50 250,58 C228,76 172,76 150,58 Z" fill="${t.dentro}"/>
+        <path d="M150,58 C172,50 228,50 250,58 C228,76 172,76 150,58 Z" fill="${hex}"/><path d="M150,58 C172,50 228,50 250,58 C228,76 172,76 150,58 Z" fill="${t.dentro}"/>
         <path d="M138,55 C165,96 235,96 262,55 L250,58 C228,78 172,78 150,58 Z" fill="${hex}" stroke="${t.borda}" stroke-width="1.2" stroke-linejoin="round"/>
         <path d="M144,57 C168,88 232,88 256,57" fill="none" stroke="${t.canelado}" stroke-width="11" stroke-dasharray="1.6 4"/>`;
     },

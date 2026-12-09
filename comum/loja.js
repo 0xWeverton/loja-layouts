@@ -300,7 +300,7 @@
   /* ---------- barrinha para alternar entre as opções (só para a apresentação) ---------- */
   function seletorDeOpcoes() {
     const atual = document.body.dataset.opcao;
-    if (!atual) return;
+    if (!atual || /[?&]previa\b/.test(location.search)) return;   // ?previa esconde a barrinha (capturas)
     const host = document.createElement('div');
     host.setAttribute('data-seletor-opcoes', '');
     const raiz = host.attachShadow({ mode: 'open' });
@@ -309,7 +309,7 @@
       :host{position:fixed;left:12px;bottom:12px;z-index:2147483000;font:500 13px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
       nav{display:flex;align-items:center;gap:2px;padding:4px;background:#fff;color:#111;border-radius:999px;box-shadow:0 2px 12px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.08)}
       span{padding:0 6px 0 10px;color:#555}
-      a{display:grid;place-items:center;min-width:32px;height:32px;padding:0 10px;border-radius:999px;color:inherit;text-decoration:none;box-sizing:border-box}
+      a{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;min-width:32px;height:32px;padding:0 10px;border-radius:999px;color:inherit;text-decoration:none;box-sizing:border-box}
       a:hover{background:#eee} a:focus-visible{outline:2px solid #111;outline-offset:2px}
       a[aria-current]{background:#111;color:#fff}
       .todas{padding:0 12px}

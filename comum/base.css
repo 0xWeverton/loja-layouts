@@ -20,6 +20,7 @@ button { font: inherit; color: inherit; }
 
 /* carrossel: rolagem nativa, com encaixe */
 [data-trilho] {
+  position: relative; /* prende os textos .sr dos cartões dentro da área rolável */
   display: flex; overflow-x: auto; overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory; scrollbar-width: none;
 }

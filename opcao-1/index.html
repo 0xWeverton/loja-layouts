@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urdume | Camisetas, camisas, moletons e jaquetas</title>
+  <meta name="description" content="Camisetas, camisas, polos, moletons, jaquetas e bonés. Frete grátis acima de R$ 299, 5% de desconto no Pix e até 3x sem juros no cartão.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Cpath d='M10 7h4.6l-1.8 11.5c-.3 1.900.5 3 2 3s2.600-1.100 2.900-3L19.500 7h4.600l-1.900 12c-.6 4-3.300 6.500-7.400 6.500s-6.300-2.500-5.700-6.500z' fill='%23FFD60A'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../comum/base.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body data-opcao="1">
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="cab" data-cabecalho>
+    <div class="cab__topo">
+      <button type="button" class="cab__acao cab__menu-btn" data-alternar="#menu" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+        <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+
+      <a class="logo" href="./" aria-label="Urdume, página inicial">URDUME</a>
+
+      <form class="busca" role="search" data-busca>
+        <label class="sr" for="busca-campo">Buscar na loja</label>
+        <input id="busca-campo" type="search" name="q" placeholder="O que você procura?" autocomplete="off">
+        <button type="submit" aria-label="Buscar">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.500-3.500"/></svg>
+        </button>
+      </form>
+
+      <div class="cab__acoes">
+        <a class="cab__acao cab__conta" href="#rodape">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.400 3.600-7 8-7s8 2.600 8 7"/></svg>
+          <span>Entrar</span>
+        </a>
+        <a class="cab__acao cab__favoritos" href="#vitrine" aria-label="Favoritos">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500s-7.500-4.600-7.500-10.200A4.300 4.300 0 0 1 12 7.600a4.300 4.300 0 0 1 7.500 2.700c0 5.600-7.500 10.200-7.500 10.200z"/></svg>
+        </a>
+        <button type="button" class="cab__acao" data-abrir-carrinho aria-label="Abrir carrinho">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.500l2.200 11h10.600l2-8H7"/><circle cx="9.500" cy="19.500" r="1.500"/><circle cx="17" cy="19.500" r="1.500"/></svg>
+          <span class="cab__contador" data-carrinho-qtd data-qtd="0" aria-hidden="true">0</span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="menu" class="menu" aria-label="Categorias">
+      <div class="menu__dentro">
+        <ul class="menu__lista">
+          <li><a href="#vitrine" data-cat="camisetas">Camisetas</a></li>
+          <li><a href="#vitrine" data-cat="camisas">Camisas</a></li>
+          <li><a href="#vitrine" data-cat="polos">Polos</a></li>
+          <li><a href="#vitrine" data-cat="moletons">Moletons</a></li>
+          <li><a href="#vitrine" data-cat="jaquetas">Jaquetas</a></li>
+          <li><a href="#vitrine" data-cat="bones">Bonés</a></li>
+          <li><a href="#vitrine" data-cat="outlet">Outlet</a></li>
+        </ul>
+        <p class="menu__promo">Até 3x sem juros no cartão</p>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <h1 class="sr">Urdume: camisetas, camisas, moletons e jaquetas</h1>
+
+    <!-- HERO -->
+    <section class="hero" data-carrossel data-laco data-auto="6500" data-slides aria-roledescription="carrossel" aria-label="Destaques">
+      <div class="hero__trilho" data-trilho>
+
+        <article class="slide" aria-roledescription="slide" aria-label="1 de 3">
+          <img class="slide__foto" src="../comum/img/skate-noite.webp" width="1440" height="960" alt="Skatista cruzando uma avenida à noite, com as luzes da cidade borradas" style="--foco:70% 55%;--foco-m:44% 55%" fetchpriority="high">
+          <div class="slide__conteudo">
+            <div class="slide__texto">
+              <p class="etiqueta"><span>Lançamento</span></p>
+              <h2 class="titulo slide__titulo">Jaqueta Bomber</h2>
+              <p class="slide__sub">Verde-militar</p>
+            </div>
+            <p class="chamada" data-chamada="jaqueta-bomber">
+              <span class="sr" data-falado>3x de R$ 109,97 sem juros</span>
+              <span class="chamada__vezes" aria-hidden="true"><b>3x</b><i>de R$</i></span>
+              <span class="chamada__valor" aria-hidden="true"><span data-inteiro>109</span><sup data-centavos>,97</sup></span>
+            </p>
+            <a class="botao botao--amarelo slide__cta" href="#vitrine" data-cat="jaquetas">Ver jaquetas</a>
+          </div>
+        </article>
+
+        <article class="slide" aria-roledescription="slide" aria-label="2 de 3">
+          <img class="slide__foto" src="../comum/img/jaqueta-vermelha-estrada.webp" width="1440" height="960" alt="Pessoa de jaqueta vermelha caminhando por uma estrada ao amanhecer" style="--foco:52% 60%" loading="lazy" decoding="async">
+          <div class="slide__conteudo">
+            <div class="slide__texto">
+              <p class="etiqueta"><span>Coleção de frio</span></p>
+              <h2 class="titulo slide__titulo">Moletons Canguru</h2>
+              <p class="slide__sub">Felpados por dentro, do P ao XG</p>
+            </div>
+            <p class="chamada" data-chamada="moletom-canguru">
+              <span class="sr" data-falado>A partir de 3x de R$ 76,63 sem juros</span>
+              <span class="chamada__vezes" aria-hidden="true"><b>3x</b><i>de R$</i></span>
+              <span class="chamada__valor" aria-hidden="true"><span data-inteiro>76</span><sup data-centavos>,63</sup></span>
+            </p>
+            <a class="botao botao--amarelo slide__cta" href="#vitrine" data-cat="moletons">Ver moletons</a>
+          </div>
+        </article>
+
+        <article class="slide" aria-roledescription="slide" aria-label="3 de 3">
+          <img class="slide__foto" src="../comum/img/camiseta-branca-muro.webp" width="1440" height="960" alt="Homem de camiseta branca e jeans, de braços cruzados, encostado num muro" style="--foco:68% 45%;--foco-m:72% 45%" loading="lazy" decoding="async">
+          <div class="slide__conteudo">
+            <div class="slide__texto">
+              <p class="etiqueta"><span>Outlet</span></p>
+              <h2 class="titulo slide__titulo">Até 25% off</h2>
+              <p class="slide__sub">Últimas peças da coleção passada</p>
+            </div>
+            <p class="chamada" data-chamada="bone-aba-curva">
+              <span class="sr" data-falado>A partir de 3x de R$ 19,97 sem juros</span>
+              <span class="chamada__vezes" aria-hidden="true"><b>3x</b><i>de R$</i></span>
+              <span class="chamada__valor" aria-hidden="true"><span data-inteiro>19</span><sup data-centavos>,97</sup></span>
+            </p>
+            <a class="botao botao--amarelo slide__cta" href="#vitrine" data-cat="outlet">Ver outlet</a>
+          </div>
+        </article>
+
+      </div>
+
+      <button type="button" class="hero__seta hero__seta--ant" data-anterior aria-label="Destaque anterior">
+        <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button type="button" class="hero__seta hero__seta--prox" data-proximo aria-label="Próximo destaque">
+        <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+      <div class="tracos hero__tracos" data-pontos></div>
+    </section>
+
+    <!-- CATEGORIAS -->
+    <section class="cats" aria-labelledby="cats-titulo">
+      <h2 class="sr" id="cats-titulo">Categorias</h2>
+      <div class="cats__lista" data-categorias></div>
+    </section>
+
+    <!-- VITRINE COM ABAS -->
+    <section class="secao" id="vitrine" aria-labelledby="vitrine-titulo">
+      <h2 class="sr" id="vitrine-titulo">Produtos</h2>
+      <div class="abas" role="tablist" aria-label="Vitrines" data-abas>
+        <button type="button" class="aba" role="tab" data-aba="mais-vendidos" data-alvo="#vitrine-principal" aria-selected="true" aria-controls="vitrine-principal">Mais vendidos</button>
+        <button type="button" class="aba" role="tab" data-aba="novidades" data-alvo="#vitrine-principal" aria-selected="false" aria-controls="vitrine-principal" tabindex="-1">Novidades</button>
+        <button type="button" class="aba" role="tab" data-aba="outlet" data-alvo="#vitrine-principal" aria-selected="false" aria-controls="vitrine-principal" tabindex="-1">Outlet</button>
+      </div>
+      <div class="carrossel" data-carrossel>
+        <button type="button" class="seta seta--ant" data-anterior aria-label="Produtos anteriores">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="trilho" id="vitrine-principal" role="tabpanel" aria-label="Produtos da vitrine" data-trilho data-vitrine="mais-vendidos"></div>
+        <button type="button" class="seta seta--prox" data-proximo aria-label="Próximos produtos">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+        <div class="tracos tracos--claro" data-pontos></div>
+      </div>
+    </section>
+
+    <!-- DIVIDIDO: MINI-CARROSSEL + BANNER ALTO -->
+    <section class="duo" aria-labelledby="duo-titulo">
+      <div class="carrossel" data-carrossel>
+        <button type="button" class="seta seta--ant" data-anterior aria-label="Produtos anteriores">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="trilho" data-trilho data-produtos="jaqueta-bomber,jaqueta-corta-vento,moletom-canguru,moletom-urdume"></div>
+        <button type="button" class="seta seta--prox" data-proximo aria-label="Próximos produtos">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+        <div class="tracos tracos--claro" data-pontos></div>
+      </div>
+      <a class="banner-alto" href="#vitrine" data-cat="jaquetas">
+        <img src="../comum/img/capuz-chuva.webp" width="960" height="1438" alt="Homem de perfil com jaqueta preta de capuz, prédios ao fundo" style="object-position:60% 70%" loading="lazy" decoding="async">
+        <span class="banner-alto__texto">
+          <span class="titulo banner-alto__titulo" id="duo-titulo" role="heading" aria-level="2">Linha de frio</span>
+          <span class="banner-alto__link">Confira</span>
+        </span>
+      </a>
+    </section>
+
+    <!-- FAIXA PRETA -->
+    <section class="faixa" aria-labelledby="faixa-titulo">
+      <div class="faixa__dentro">
+        <div>
+          <h2 class="titulo faixa__titulo" id="faixa-titulo">Uma linha completa para a rua</h2>
+          <p class="faixa__texto">Camiseta, moletom e jaqueta que combinam entre si, do treino ao fim de semana.</p>
+          <a class="botao botao--amarelo" href="#vitrine">Conheça agora</a>
+        </div>
+        <div class="trio" data-trio aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- MEIO-BANNERS -->
+    <section class="meios" aria-label="Linhas em destaque">
+      <article class="meio">
+        <img src="../comum/img/cafe-jaqueta.webp" width="1440" height="960" alt="Homem de jaqueta preta e camiseta cinza segurando uma xícara de café" style="object-position:75% 40%" loading="lazy" decoding="async">
+        <div class="meio__texto">
+          <h2 class="titulo meio__titulo">Linha básica</h2>
+          <p>Camisetas de algodão pima que seguram a rotina sem perder o caimento.</p>
+          <a class="botao botao--contorno" href="#vitrine" data-cat="camisetas">Conheça</a>
+        </div>
+      </article>
+      <article class="meio">
+        <img src="../comum/img/moletom-grafite.webp" width="1280" height="783" alt="Pessoa de moletom azul com capuz sentada diante de um muro grafitado" style="object-position:55% 55%" loading="lazy" decoding="async">
+        <div class="meio__texto">
+          <h2 class="titulo meio__titulo">Linha moletom</h2>
+          <p>Canguru com capuz forrado e punho canelado, em quatro cores.</p>
+          <a class="botao botao--contorno" href="#vitrine" data-cat="moletons">Conheça</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- MELHORES OFERTAS -->
+    <section class="secao" id="ofertas" aria-labelledby="ofertas-titulo">
+      <h2 class="titulo secao__titulo" id="ofertas-titulo">Melhores ofertas</h2>
+      <div class="carrossel" data-carrossel>
+        <button type="button" class="seta seta--ant" data-anterior aria-label="Ofertas anteriores">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="trilho" data-trilho data-vitrine="ofertas"></div>
+        <button type="button" class="seta seta--prox" data-proximo aria-label="Próximas ofertas">
+          <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+        <div class="tracos tracos--claro" data-pontos></div>
+      </div>
+    </section>
+
+    <!-- BENEFÍCIOS -->
+    <section class="beneficios" aria-label="Vantagens de comprar na Urdume">
+      <ul class="beneficios__lista">
+        <li class="beneficio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4.500L21 12.500V16h-8z"/><circle cx="6.500" cy="17.500" r="2"/><circle cx="17" cy="17.500" r="2"/></svg>
+          <p><strong>Frete grátis</strong><span>em compras acima de R$ 299</span></p>
+        </li>
+        <li class="beneficio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h15l-3.500-3.500M20 16H5l3.500 3.500"/></svg>
+          <p><strong>Troca grátis</strong><span>em até 30 dias</span></p>
+        </li>
+        <li class="beneficio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.500"/><circle cx="17" cy="17" r="2.500"/></svg>
+          <p><strong>5% de desconto</strong><span>pagando no Pix</span></p>
+        </li>
+        <li class="beneficio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="5" width="19" height="14" rx="2"/><path d="M2.500 10h19M6 15h4"/></svg>
+          <p><strong>Até 3x sem juros</strong><span>no cartão de crédito</span></p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="rodape" id="rodape">
+    <div class="rodape__dentro">
+      <section class="news" aria-labelledby="news-titulo">
+        <div>
+          <h2 class="titulo news__titulo" id="news-titulo">Receba os lançamentos primeiro</h2>
+          <p class="news__texto">Um e-mail por semana com peças novas e ofertas do outlet.</p>
+        </div>
+        <div class="news__caixa">
+          <form class="news__form" data-news>
+            <label class="sr" for="news-email">Seu e-mail</label>
+            <input id="news-email" type="email" name="email" placeholder="seu@email.com" autocomplete="email" required>
+            <button type="submit" class="botao botao--amarelo">Quero receber</button>
+          </form>
+          <p class="news__ok" data-news-ok role="status" hidden>E-mail cadastrado. Os próximos lançamentos chegam na sua caixa de entrada.</p>
+        </div>
+      </section>
+
+      <div class="rodape__colunas">
+        <nav aria-labelledby="rod-loja">
+          <h3 id="rod-loja">Loja</h3>
+          <ul>
+            <li><a href="#vitrine" data-cat="camisetas">Camisetas</a></li>
+            <li><a href="#vitrine" data-cat="camisas">Camisas</a></li>
+            <li><a href="#vitrine" data-cat="polos">Polos</a></li>
+            <li><a href="#vitrine" data-cat="moletons">Moletons</a></li>
+            <li><a href="#vitrine" data-cat="jaquetas">Jaquetas</a></li>
+            <li><a href="#vitrine" data-cat="bones">Bonés</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="rod-ajuda">
+          <h3 id="rod-ajuda">Ajuda</h3>
+          <ul>
+            <li><a href="#rodape">Trocas e devoluções</a></li>
+            <li><a href="#rodape">Prazos de entrega</a></li>
+            <li><a href="#rodape">Guia de tamanhos</a></li>
+            <li><a href="#rodape">Rastrear pedido</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="rod-urdume">
+          <h3 id="rod-urdume">A Urdume</h3>
+          <ul>
+            <li><a href="#rodape">Sobre a marca</a></li>
+            <li><a href="#rodape">Política de privacidade</a></li>
+            <li><a href="#rodape">Termos de uso</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h3>Atendimento</h3>
+          <ul>
+            <li><a href="#" data-zap>WhatsApp: (11)&nbsp;90000&#8209;0000</a></li>
+            <li><a href="mailto:contato@sualoja.com.br">contato@sualoja.com.br</a></li>
+            <li>Segunda a sexta, das 9h às 18h</li>
+          </ul>
+        </div>
+        <div class="rodape__pagamento">
+          <h3>Formas de pagamento</h3>
+          <ul class="pagamentos">
+            <li>Pix</li>
+            <li>Cartão de crédito</li>
+            <li>Boleto</li>
+          </ul>
+          <p>Pagamento processado por Mercado Pago e Stripe.</p>
+        </div>
+      </div>
+
+      <div class="rodape__fim">
+        <span class="logo logo--rodape" aria-hidden="true">URDUME</span>
+        <p>© 2026 Urdume. Loja de demonstração: nome, fotos e produtos são ilustrativos.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="zap" href="#" data-zap aria-label="Falar com a loja no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 3a9 9 0 0 0-7.700 13.600L3 21l4.600-1.200A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round"/>
+      <path d="M9 8.200c0 3.800 3 6.800 6.800 6.800l1-1.900-2.300-1-.8.900c-1.200-.5-2.100-1.400-2.600-2.600l.9-.8-1-2.300z" fill="currentColor"/>
+    </svg>
+  </a>
+
+  <!-- CARRINHO -->
+  <dialog class="carrinho" data-carrinho aria-labelledby="carrinho-titulo">
+    <header class="carrinho__cab">
+      <h2 class="titulo carrinho__titulo" id="carrinho-titulo">Carrinho <span class="carrinho__qtd">(<span data-carrinho-qtd>0</span>)</span></h2>
+      <button type="button" class="carrinho__fechar" data-fechar-carrinho aria-label="Fechar carrinho">
+        <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </header>
+
+    <div class="carrinho__frete" data-carrinho-cheio>
+      <p data-frete-texto></p>
+      <div class="barra" data-frete-barra><span></span></div>
+    </div>
+
+    <div class="carrinho__vazio" data-carrinho-vazio>
+      <p class="carrinho__vazio-titulo">Seu carrinho está vazio</p>
+      <p>Escolha um tamanho e toque em Comprar: a peça aparece aqui.</p>
+      <button type="button" class="botao botao--preto" data-fechar-carrinho>Continuar comprando</button>
+    </div>
+
+    <ul class="carrinho__lista" data-carrinho-lista></ul>
+
+    <footer class="carrinho__pe" data-carrinho-cheio>
+      <dl class="totais">
+        <div class="totais__linha totais__linha--forte"><dt>Subtotal</dt><dd data-carrinho-subtotal></dd></div>
+        <div class="totais__linha"><dt>No Pix, com 5% de desconto</dt><dd data-carrinho-pix></dd></div>
+        <div class="totais__linha"><dt>No cartão, sem juros</dt><dd data-carrinho-parcela></dd></div>
+      </dl>
+      <button type="button" class="botao botao--preto botao--largo" data-finalizar>Finalizar compra</button>
+      <p class="demo" data-demo-pagamento hidden>Demonstração: aqui o cliente paga com Pix, cartão ou boleto pelo Mercado Pago ou Stripe.</p>
+    </footer>
+  </dialog>
+
+  <script src="../comum/catalogo.js"></script>
+  <script src="../comum/pecas.js"></script>
+  <script src="../comum/loja.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

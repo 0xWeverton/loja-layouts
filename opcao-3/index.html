@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urdume | Camisetas, camisas e moletons estampados</title>
+<meta name="description" content="Camisetas, camisas, polos, moletons, jaquetas e bonés da Urdume. Frete grátis acima de R$ 299, 5% de desconto no Pix e até 3x sem juros no cartão.">
+<meta name="theme-color" content="#FFC530">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FFFCF2'/%3E%3Ccircle cx='12' cy='13' r='10' fill='%232B3FE8'/%3E%3Ccircle cx='20' cy='19' r='10' fill='%23FF4D2E' style='mix-blend-mode:multiply'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../comum/base.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body data-opcao="3">
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" data-cabecalho>
+  <div class="largura topo__linha">
+    <button type="button" class="topo__menu" data-alternar="#menu" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+      <svg class="icone icone--abrir" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      <svg class="icone icone--fechar" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+
+    <a class="logo" href="./" aria-label="Urdume, página inicial">Urdume</a>
+
+    <div class="menu" id="menu">
+      <nav aria-label="Categorias">
+        <ul class="menu__lista">
+          <li><a href="#vitrine" data-filtrar="camisetas">Camisetas</a></li>
+          <li><a href="#vitrine" data-filtrar="camisas">Camisas</a></li>
+          <li><a href="#vitrine" data-filtrar="polos">Polos</a></li>
+          <li><a href="#vitrine" data-filtrar="moletons">Moletons</a></li>
+          <li><a href="#vitrine" data-filtrar="jaquetas">Jaquetas</a></li>
+          <li><a href="#vitrine" data-filtrar="bones">Bonés</a></li>
+          <li><a href="#vitrine" data-filtrar="outlet">Outlet</a></li>
+        </ul>
+      </nav>
+      <form class="busca" role="search" action="#vitrine">
+        <label class="sr" for="busca-campo">Buscar na loja</label>
+        <input id="busca-campo" type="search" name="q" placeholder="Buscar na loja" autocomplete="off">
+        <button type="submit" aria-label="Buscar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        </button>
+      </form>
+      <a class="menu__entrar" href="#">Entrar na conta</a>
+    </div>
+
+    <div class="topo__acoes">
+      <a class="acao acao--entrar" href="#">Entrar</a>
+      <a class="acao acao--icone" href="#" aria-label="Favoritos">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="miter" aria-hidden="true"><path d="M12 20.5 4.2 12.6a4.9 4.9 0 0 1 0-7 4.9 4.9 0 0 1 7 0l.8.8.8-.8a4.9 4.9 0 0 1 7 0 4.9 4.9 0 0 1 0 7Z"/></svg>
+      </a>
+      <button type="button" class="sacola" data-abrir-carrinho aria-haspopup="dialog">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="miter" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="sacola__texto">Carrinho</span>
+        <span class="sacola__qtd" data-carrinho-qtd>0</span><span class="sr"> itens</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="faixa" role="region" aria-label="Vantagens da loja">
+  <div class="faixa__trilho">
+    <ul class="faixa__grupo">
+      <li>Frete grátis acima de R$ 299</li>
+      <li>5% de desconto no Pix</li>
+      <li>Até 3x sem juros no cartão</li>
+      <li>Troca grátis em 30 dias</li>
+    </ul>
+    <ul class="faixa__grupo" aria-hidden="true">
+      <li>Frete grátis acima de R$ 299</li>
+      <li>5% de desconto no Pix</li>
+      <li>Até 3x sem juros no cartão</li>
+      <li>Troca grátis em 30 dias</li>
+    </ul>
+  </div>
+</div>
+
+<main id="conteudo">
+
+  <!-- HERO-CARTAZ -->
+  <section class="cartaz" aria-labelledby="t-cartaz">
+    <div class="largura cartaz__grade">
+      <div class="cartaz__texto">
+        <h1 class="cartaz__titulo" id="t-cartaz"><span>Tinta fresca</span> <span>pra vestir</span> <span>na rua</span></h1>
+        <div class="cartaz__apoio">
+          <p>Camisetas, camisas e moletons de algodão com estampa em cor chapada. Escolha a tinta, o tamanho e leve.</p>
+          <div class="cartaz__acoes">
+            <a class="botao" href="#vitrine" data-filtrar="novidades">Ver novidades</a>
+            <a class="link" href="#ofertas">Ir para as ofertas</a>
+          </div>
+        </div>
+      </div>
+      <div class="cartaz__lado" id="destaque"></div>
+    </div>
+  </section>
+
+  <!-- CATEGORIAS -->
+  <section class="secao" aria-labelledby="t-categorias">
+    <div class="largura">
+      <h2 class="titulo" id="t-categorias">Escolha pela peça</h2>
+      <div class="mosaico" data-categorias></div>
+    </div>
+  </section>
+
+  <!-- VITRINE COM ABAS -->
+  <section class="secao secao--vitrine" id="vitrine" aria-labelledby="t-vitrine">
+    <div class="largura">
+      <h2 class="sr" id="t-vitrine">Vitrine</h2>
+      <div class="abas" role="tablist" aria-label="Coleções">
+        <button type="button" class="aba" role="tab" data-aba="mais-vendidos" data-alvo="#grade" aria-controls="grade" aria-selected="true">Mais vendidos</button>
+        <button type="button" class="aba" role="tab" data-aba="novidades" data-alvo="#grade" aria-controls="grade" aria-selected="false" tabindex="-1">Novidades</button>
+        <button type="button" class="aba" role="tab" data-aba="outlet" data-alvo="#grade" aria-controls="grade" aria-selected="false" tabindex="-1">Outlet</button>
+      </div>
+      <p class="filtro" id="filtro" role="status" hidden>
+        <span data-filtro-nome></span>
+        <button type="button" class="link" data-limpar-filtro>Voltar aos mais vendidos</button>
+      </p>
+      <div class="grade" id="grade" role="tabpanel" aria-labelledby="t-vitrine" data-vitrine="mais-vendidos" data-limite="8"></div>
+    </div>
+  </section>
+
+  <!-- BANNER DE FOTO -->
+  <section class="rua" aria-labelledby="t-rua">
+    <img src="../comum/img/skate-parede-amarela.webp" width="1440" height="960" loading="lazy" decoding="async"
+         alt="Skatista de gorro vermelho passando em frente a uma parede amarela">
+    <div class="largura rua__texto">
+      <h2 class="titulo" id="t-rua">Feita pra rua</h2>
+      <p>Camiseta e moletom pra usar todo dia, do rolê ao trabalho.</p>
+      <a class="botao" href="#vitrine" data-filtrar="camisetas">Ver camisetas</a>
+    </div>
+  </section>
+
+  <!-- OFERTAS -->
+  <section class="ofertas" id="ofertas" aria-labelledby="t-ofertas" data-carrossel>
+    <div class="largura">
+      <div class="ofertas__topo">
+        <h2 class="ofertas__titulo" id="t-ofertas">Ofertas</h2>
+        <p class="ofertas__texto">Até <span data-max-desconto>25</span>% de desconto no outlet e os preços mais procurados da loja.</p>
+        <div class="setas">
+          <button type="button" class="seta" data-anterior aria-label="Ofertas anteriores">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square" aria-hidden="true"><path d="M14.5 5l-7 7 7 7"/></svg>
+          </button>
+          <button type="button" class="seta" data-proximo aria-label="Próximas ofertas">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square" aria-hidden="true"><path d="M9.5 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="ofertas__trilho" data-trilho data-vitrine="ofertas" role="group" aria-label="Produtos em oferta" tabindex="0"></div>
+      <div class="pontos" data-pontos></div>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section class="vantagens" aria-labelledby="t-vantagens">
+    <h2 class="sr" id="t-vantagens">Vantagens de comprar na Urdume</h2>
+    <ul class="vantagens__lista">
+      <li class="vantagem">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" aria-hidden="true"><path d="M2 6h11v10H2zM13 9h4.5L21 12.5V16h-8"/><circle cx="6.5" cy="17.5" r="1.9" fill="#FFFCF2"/><circle cx="17" cy="17.5" r="1.9" fill="#FFFCF2"/></svg>
+        <h3>Frete grátis</h3>
+        <p>Em compras acima de R$ 299.</p>
+      </li>
+      <li class="vantagem">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 8h15M15.5 4.5 19 8l-3.5 3.5M20 16H5M8.5 12.5 5 16l3.5 3.5"/></svg>
+        <h3>Troca grátis</h3>
+        <p>Você tem 30 dias para trocar.</p>
+      </li>
+      <li class="vantagem">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.6"/><circle cx="17" cy="17" r="2.6"/></svg>
+        <h3>5% de desconto no Pix</h3>
+        <p>O desconto aparece no fechamento.</p>
+      </li>
+      <li class="vantagem">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18v12H3zM3 10h18M7 15h4"/></svg>
+        <h3>Até 3x sem juros</h3>
+        <p>No cartão de crédito.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="aviso-colecao" aria-labelledby="t-news">
+    <div class="largura aviso-colecao__grade">
+      <div>
+        <h2 class="titulo" id="t-news">Coleção nova no seu e-mail</h2>
+        <p class="aviso-colecao__texto">Avisamos quando sair estampa nova e quando o outlet for reposto.</p>
+      </div>
+      <div class="aviso-colecao__form">
+        <form class="news" data-news>
+          <label for="news-email">Seu e-mail</label>
+          <div class="news__linha">
+            <input id="news-email" type="email" name="email" required autocomplete="email" placeholder="voce@email.com">
+            <button type="submit" class="botao botao--gema">Quero receber</button>
+          </div>
+        </form>
+        <p class="news__ok" data-news-ok role="status" hidden>Pronto, você está na lista.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="largura rodape__grade">
+    <div class="rodape__marca">
+      <p class="logo logo--rodape">Urdume</p>
+      <p>Roupa de algodão com estampa em cor chapada, feita pra usar todo dia.</p>
+    </div>
+    <nav aria-labelledby="t-rod-loja">
+      <h3 id="t-rod-loja">Loja</h3>
+      <ul>
+        <li><a href="#vitrine" data-filtrar="camisetas">Camisetas</a></li>
+        <li><a href="#vitrine" data-filtrar="camisas">Camisas</a></li>
+        <li><a href="#vitrine" data-filtrar="polos">Polos</a></li>
+        <li><a href="#vitrine" data-filtrar="moletons">Moletons</a></li>
+        <li><a href="#vitrine" data-filtrar="jaquetas">Jaquetas</a></li>
+        <li><a href="#vitrine" data-filtrar="bones">Bonés</a></li>
+      </ul>
+    </nav>
+    <nav aria-labelledby="t-rod-ajuda">
+      <h3 id="t-rod-ajuda">Ajuda</h3>
+      <ul>
+        <li><a href="#">Trocas e devoluções</a></li>
+        <li><a href="#">Prazos de entrega</a></li>
+        <li><a href="#">Tabela de medidas</a></li>
+        <li><a href="#">Rastrear pedido</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h3>Pagamento</h3>
+      <ul class="pagamentos">
+        <li>Pix</li>
+        <li>Cartão de crédito</li>
+        <li>Boleto</li>
+      </ul>
+      <p class="rodape__nota">Pagamento processado por Mercado Pago e Stripe.</p>
+      <h3 class="rodape__contato">Atendimento</h3>
+      <p>Segunda a sexta, das 9h às 18h. <a href="#" data-whatsapp>Chamar no WhatsApp</a></p>
+    </div>
+  </div>
+  <div class="largura rodape__fim">
+    <p>© 2026 Urdume. Nome, produtos e preços de demonstração.</p>
+  </div>
+</footer>
+
+<a class="zap" href="#" data-whatsapp aria-label="Falar com a loja no WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<!-- CARRINHO LATERAL -->
+<dialog class="carrinho" data-carrinho aria-labelledby="t-carrinho">
+  <header class="carrinho__topo">
+    <h2 id="t-carrinho">Carrinho</h2>
+    <button type="button" class="carrinho__fechar" data-fechar-carrinho aria-label="Fechar carrinho">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+  </header>
+
+  <div class="carrinho__vazio" data-carrinho-vazio>
+    <p class="carrinho__vazio-titulo">Seu carrinho está vazio</p>
+    <p>Escolha uma peça e um tamanho na vitrine para começar.</p>
+    <a class="botao" href="#vitrine" data-fechar-carrinho>Ver a vitrine</a>
+  </div>
+
+  <div class="carrinho__cheio" data-carrinho-cheio hidden>
+    <div class="frete">
+      <p data-frete-texto></p>
+      <div class="frete__trilho"><div class="frete__barra" data-frete-barra></div></div>
+    </div>
+    <ul class="carrinho__lista" data-carrinho-lista></ul>
+    <div class="carrinho__total">
+      <dl>
+        <div><dt>Subtotal</dt><dd data-carrinho-subtotal></dd></div>
+        <div><dt>No Pix, com 5% de desconto</dt><dd data-carrinho-pix></dd></div>
+        <div><dt>No cartão, sem juros</dt><dd data-carrinho-parcela></dd></div>
+      </dl>
+      <button type="button" class="botao botao--cheio" data-finalizar>Finalizar compra</button>
+      <p class="demo" data-demo-pagamento hidden>Demonstração: aqui o cliente paga com Pix, cartão ou boleto pelo Mercado Pago ou Stripe.</p>
+    </div>
+  </div>
+</dialog>
+
+<script src="../comum/catalogo.js"></script>
+<script src="../comum/pecas.js"></script>
+<script src="../comum/loja.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
