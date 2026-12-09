@@ -1,0 +1,44 @@
+/* Estrutura mínima que os comportamentos de loja.js esperam. Sem cor, sem fonte:
+   a identidade visual é de cada opção. */
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
+img, svg { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+
+/* texto só para leitor de tela */
+.sr {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+
+/* peça de roupa em SVG ocupa a largura da caixa */
+.peca { width: 100%; height: auto; }
+.peca__texto { font-family: inherit; }
+
+/* carrossel: rolagem nativa, com encaixe */
+[data-trilho] {
+  display: flex; overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; scrollbar-width: none;
+}
+[data-trilho]::-webkit-scrollbar { display: none; }
+[data-trilho] > * { flex: 0 0 auto; scroll-snap-align: start; }
+
+/* estrelas: preenchidas até a nota (--nota de 0 a 5). Defina --estrela e --estrela-vazia. */
+.nota__estrelas {
+  background: linear-gradient(90deg, var(--estrela, currentColor) calc(var(--nota) / 5 * 100%), var(--estrela-vazia, rgba(128,128,128,.35)) 0);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
+/* carrinho: <dialog> vira painel lateral à direita */
+dialog[data-carrinho] {
+  margin: 0 0 0 auto; padding: 0; border: 0;
+  width: min(100vw, 440px); max-width: 100vw;
+  height: 100dvh; max-height: 100dvh;
+  overflow: hidden;
+}
+dialog[data-carrinho][open] { display: flex; flex-direction: column; }
+
+html[data-menu-aberto] { overflow: hidden; }
